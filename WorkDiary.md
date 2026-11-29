@@ -6,7 +6,7 @@
 
 **Time spent:** 2 hours
 
-**Collaborators:** Rouan Chen
+**Collaborators:** None
 
 **Work completed:**
 
@@ -18,6 +18,6 @@
 
 **Next steps:**
 
-- Review Prototype I with my partner.
-- Work on the remaining functions for Prototype II.
-- Improve input validation.
+- Share the Prototype I code with my partner.
+- My partner will work on the remaining functions for Prototype II.
+- Review and test the program together.
