@@ -12,6 +12,7 @@ We are making a course planner to help Smith students organize their courses and
 
 - `smith_course_planner.py`: Our main Python program.
 - `README.md`: Information about our project and how to use it.
+- `WorkDiary.md`: A record of our work and progress throughout the project.
 
 ## How to Run the Program
 
