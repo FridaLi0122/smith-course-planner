@@ -24,15 +24,16 @@ For our first prototype, we finished the main menu and the functions for adding 
 
 We also tested the menu to make sure users can choose different options and return to the main menu.
 
-## Next Steps
+## Prototype II
 
-For Prototype II, we plan to work on the following functions:
+For our second prototype, we completed the remaining core functions for removing courses, calculating total credits, displaying the weekly schedule, and checking for time conflicts. Users can now remove courses from their list, view their weekly schedule ordered by weekdays, and check for overlapping slots. We also added input validation to ensure non-integer credits do not crash the program.
 
-- Removing courses
-- Calculating total credits
-- Displaying the weekly schedule
-- Checking for time conflicts
+## Next Step
+For our final deliverables, we plan to enhance the user experience and add data persistence to our course planner:
 
-We have already created these functions, but they do not work yet. We also need to improve how our program handles incorrect inputs.
+-Implement file input and output so that user course information is automatically saved. They will not lose the data even if they accidentally close the window.
 
-For now, the program does not save course information after it is closed.
+-Allow users to search for specific courses they add to the list by department and location.
+
+-Last, test the code.
+
