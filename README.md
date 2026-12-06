@@ -31,9 +31,5 @@ For our second prototype, we completed the remaining core functions for removing
 ## Next Step
 For our final deliverables, we plan to enhance the user experience and add data persistence to our course planner:
 
--Implement file input and output so that user course information is automatically saved. They will not lose the data even if they accidentally close the window.
-
--Allow users to search for specific courses they add to the list by department and location.
-
--Last, test the code.
+-Last, test the code. We'll adjust the code if there comes up with errors. Additionally, we will discuss the necessary improvements to the user experience. 
 
