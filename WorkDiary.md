@@ -21,3 +21,28 @@
 - Share the Prototype I code with my partner.
 - My partner will work on the remaining functions for Prototype II.
 - Review and test the program together.
+
+
+
+## Dec 6, 2026
+
+**Name:** Rouan Chen
+
+**Time spent:** 3 hours
+
+**Collaborators:** None
+
+**Work completed:**
+
+**Work completed:**
+
+- Completed the functions for removing courses, calculating total credits, displaying the weekly schedule, and checking for time conflicts.
+- Added input validation for credits to handle invalid or non-integer inputs without crashing.
+- Tested the program with different inputs and multiple courses.
+- Updated the README file with Prototype II progress and the plan for our final deliverables.
+- Committed and pushed our updated code to the GitHub repository.
+
+**Next steps:**
+
+- Share the Prototype II code with my partner.
+- Review and test the program together. Also discuss if we have any ideas on user experience improvements.
