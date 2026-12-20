@@ -53,9 +53,9 @@
 
 **Name:** Frida Li
 
-**Time spent:** [Actual time spent]
+**Time spent:** 2 hours
 
-**Collaborators:** None (worked independently)
+**Collaborators:** None
 
 **Work completed:**
 
