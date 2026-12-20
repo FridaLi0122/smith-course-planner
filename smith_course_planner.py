@@ -1,11 +1,11 @@
 # Project: Smith Course & Schedule Planner
 # Authors: Rouan Chen and Frida Li
 # Course: CSC110
-# Date: Dec 6, 2026
-# Version: Prototype II
-# Description: A program that helps students organize their courses
-# and manage their weekly schedules with course management, credit 
-# calculation, schedule viewing, and conflict detection.
+# Date: December 20, 2026
+# Version: Final Project
+# Description: A program that helps Smith students manage their
+# courses, calculate total credits, view weekly schedules,
+# and check for time conflicts.
 
 
 def main():
@@ -46,7 +46,16 @@ def main():
 
 def add_course(courses):
     """Adds a new course to the course list with input validation."""
-    course_code = input("Enter the course code (e.g. CSC110): ")
+        # Prevent empty or duplicate course codes.
+    while True:
+        course_code = input("Enter the course code (e.g. CSC110): ").strip().upper()
+
+        if course_code == "":
+            print("Course code cannot be empty.")
+        elif any(course[0] == course_code for course in courses):
+            print("This course has already been added.")
+        else:
+            break
     
     # Input validation for credits so non-integers don't crash the program
     while True:
@@ -58,9 +67,29 @@ def add_course(courses):
         except ValueError:
             print("Invalid input. Please enter a valid whole number for credits.")
             
-    days = input("Enter meeting days (e.g. Mon Wed Fri): ")
-    start_time = input("Enter start time (HH:MM): ")
-    end_time = input("Enter end time (HH:MM): ")
+    valid_days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+
+    while True:
+        days = input("Enter meeting days (e.g. Mon Wed Fri): ").title().split()
+
+        if days and all(day in valid_days for day in days):
+            break
+
+        print("Invalid days. Please use Mon, Tue, Wed, Thu, Fri, Sat, or Sun.")
+        # Validate the time range before adding a course.
+    while True:
+        start_time = input("Enter start time (HH:MM): ")
+        end_time = input("Enter end time (HH:MM): ")
+
+        start = time_to_minutes(start_time)
+        end = time_to_minutes(end_time)
+
+        if start == -1 or end == -1:
+            print("Invalid time. Please use HH:MM format.")
+        elif end <= start:
+            print("End time must be later than start time.")
+        else:
+            break
     location = input("Enter location: ")
     
     # Store all information for one course in a list.
@@ -139,30 +168,38 @@ def display_schedule(courses):
     
     for day in weekdays:
         day_courses = []
+
         for course in courses:
             # Check if the day matches case-insensitively
             if any(d.lower() == day.lower() for d in course[2]):
                 day_courses.append(course)
-        
+
         if day_courses:
+            # Sort courses by their starting times.
+            day_courses.sort(key=lambda c: time_to_minutes(c[3]))
+
             print(f"{day}:")
             for c in day_courses:
-                print(f"-{c[0]}: {c[3]} - {c[4]} @ {c[5]}")
-                
+                print(f"- {c[0]}: {c[3]} - {c[4]} @ {c[5]}")
+
     print("==============================")
     
 
 def time_to_minutes(time_str):
-    """Converts a time string in 'HH:MM' format to total minutes from midnight."""
+    """Converts a valid time string to minutes from midnight."""
     try:
         parts = time_str.split(":")
         if len(parts) == 2:
             hours = int(parts[0])
             minutes = int(parts[1])
-            return hours * 60 + minutes
+
+            if 0 <= hours <= 23 and 0 <= minutes <= 59:
+                return hours * 60 + minutes
+
     except ValueError:
         pass
-    return 0
+
+    return -1
 
 
 def check_conflicts(courses):
