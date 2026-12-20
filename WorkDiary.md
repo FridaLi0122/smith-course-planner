@@ -46,3 +46,30 @@
 
 - Share the Prototype II code with my partner.
 - Review and test the program together. Also discuss if we have any ideas on user experience improvements.
+
+
+
+## December 20, 2026
+
+**Name:** Frida Li
+
+**Time spent:** [Actual time spent]
+
+**Collaborators:** None (worked independently)
+
+**Work completed:**
+
+- Reviewed the code from Prototype II.
+- Fixed bugs related to meeting days and conflict detection.
+- Improved input validation for course codes, meeting days, and times.
+- Added a check to prevent duplicate courses.
+- Sorted courses by their starting times in the weekly schedule.
+- Tested all seven menu options and different edge cases.
+- Used ChatGPT to help understand, debug, and improve the code.
+- Updated the README and uploaded the final version to GitHub.
+
+**Next steps:**
+
+- Record the project demonstration video.
+- Complete the individual reflection.
+- Submit the final project on Gradescope.
