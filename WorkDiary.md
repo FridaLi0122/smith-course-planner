@@ -53,7 +53,7 @@
 
 **Name:** Frida Li
 
-**Time spent:** 2 hours
+**Time spent:** 3 hours
 
 **Collaborators:** Rouan Chen
 
