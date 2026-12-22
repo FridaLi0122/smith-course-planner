@@ -65,7 +65,6 @@
 - Added a check to prevent duplicate courses.
 - Sorted courses by their starting times in the weekly schedule.
 - Tested all seven menu options and different edge cases.
-- Used ChatGPT to help understand, debug, and improve the code.
 - Updated the README and uploaded the final version to GitHub.
 
 **Next steps:**
